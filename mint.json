@@ -43,8 +43,8 @@
             "pages": [
                 "docs/faqs",
                 "docs/glossary",
-                "docs/terms-and-conditions",
-                "docs/privacy-policy"
+                "legal/terms-and-conditions",
+                "legal/privacy-policy"
             ]
         }
     ],
